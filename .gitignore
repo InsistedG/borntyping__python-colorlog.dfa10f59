@@ -1,0 +1,10 @@
+*.egg-info/*
+*.pyc
+.cache
+.idea/
+.tox
+build/*
+dist/*
+doc/*.log
+MANIFEST
+venv/
